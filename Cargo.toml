@@ -1,0 +1,16 @@
+[package]
+name = "tracing-lttng-ust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tracing-core = "0.1.35"
+tracing-subscriber = { version = "0.3", default-features = false, features = ["registry"] }
+serde_json = "1"
+
+[dev-dependencies]
+tracing = "0.1"
+
+[build-dependencies]
+pkg-config = "0.3"
+cc = "1"
