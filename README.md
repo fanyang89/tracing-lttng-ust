@@ -19,7 +19,7 @@ For an application next to this checkout, add these dependencies to `Cargo.toml`
 [dependencies]
 tracing = "0.1"
 tracing-subscriber = "0.3"
-tracing-lttng-ust = { path = "../lttng-rs" }
+tracing-lttng-ust = { path = "../tracing-lttng-ust" }
 ```
 
 If you already have a subscriber, add `.with(LttngLayer::new())` before installing
